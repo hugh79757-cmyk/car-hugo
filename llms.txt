@@ -1,0 +1,21 @@
+# 자동차용품·차량 전자기기 가이드 SEO/GEO 정보
+# 사이트: https://car.informationhot.kr/
+
+## 사이트 주제
+차량용 전자기기와 자동차용품을 용도별로 비교 정리합니다. 블랙박스·내비게이션·충전기 등 구매 전 확인할 사양과 가격대를 안내합니다.
+
+## 주요 경로
+- / : 홈
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD
+- canonical 유지
+- 기본 대표 이미지: /og-default.jpg
