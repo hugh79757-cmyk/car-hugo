@@ -1,0 +1,6 @@
+name = "car-hugo"
+compatibility_date = "2025-07-31"
+
+[assets]
+directory = "."
+not_found_handling = "404-page"
